@@ -1,0 +1,2 @@
+// Satu-satunya nilai konfigurasi frontend (URL Web App, berakhiran /exec)
+window.APP_CONFIG = { GAS_URL: 'https://script.google.com/macros/s/AKfycbzkl5zXy6NmrkchI8hXtHhropz1mZsOvTtvmA_aaeAxyN1jSXB8tRrXsmRdUrlpl_WcyA/exec' };
